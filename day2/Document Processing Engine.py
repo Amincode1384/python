@@ -3,6 +3,7 @@ class Normalize:
       self.text=text
     def normaly(self):
        return self.text.strip().lower()
+      
 
     def letter(self):
        x={}
